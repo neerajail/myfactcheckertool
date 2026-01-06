@@ -1,0 +1,64 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy – FactChecker Tool</title>
+</head>
+<body style="font-family: Arial, sans-serif; line-height: 1.5; max-width: 900px; margin: 40px auto; padding: 0 16px;">
+  <h1>Privacy Policy – FactChecker Tool</h1>
+  <p><strong>Last updated:</strong> 2026-01-06</p>
+
+  <h2>Overview</h2>
+  <p>
+    FactChecker Tool helps users fact-check claims by calling an external workflow endpoint (Pipedream),
+    which in turn queries a fact-checking data source (e.g., Google Fact Check Tools / ClaimReview).
+  </p>
+
+  <h2>Data We Process</h2>
+  <ul>
+    <li><strong>User input:</strong> The claim text (and optional language) that you submit.</li>
+    <li><strong>Technical data:</strong> Basic request metadata may be processed by the workflow platform (e.g., IP address, timestamps) for operational and security purposes.</li>
+  </ul>
+
+  <h2>How We Use Data</h2>
+  <ul>
+    <li>To fetch relevant published fact-check results for the claim you provide.</li>
+    <li>To return normalized results back to the GPT for display.</li>
+    <li>To maintain reliability and prevent abuse (rate limiting / logging as needed).</li>
+  </ul>
+
+  <h2>Data Sharing</h2>
+  <p>
+    The claim you submit is sent to the workflow endpoint and may be forwarded to third-party services
+    used to search fact-check databases. These services process the claim to return matches.
+  </p>
+
+  <h2>Data Retention</h2>
+  <p>
+    By default, we do not intentionally store claim contents long-term. The workflow platform may retain logs
+    for a limited time for debugging, monitoring, and security. You can request deletion of logs if applicable.
+  </p>
+
+  <h2>Security</h2>
+  <p>
+    Reasonable technical measures are used to protect the workflow endpoint and associated secrets (e.g., API keys).
+  </p>
+
+  <h2>Your Choices</h2>
+  <ul>
+    <li>Do not submit personal, confidential, or sensitive information as part of a claim.</li>
+    <li>If you believe submitted data should be removed from logs, contact us using the details below.</li>
+  </ul>
+
+  <h2>Contact</h2>
+  <p>
+    For privacy inquiries, contact: <strong>privacy@yourdomain.com</strong>
+  </p>
+
+  <h2>Changes</h2>
+  <p>
+    This policy may be updated from time to time. The “Last updated” date will reflect changes.
+  </p>
+</body>
+</html>
